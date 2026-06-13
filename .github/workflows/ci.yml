@@ -1,0 +1,17 @@
+name: ci
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install tools
+        run: sudo apt-get update && sudo apt-get install -y shellcheck jq
+      - name: Lint shell scripts
+        run: shellcheck headshot setup.sh tests/test.sh
+      - name: Run test suite
+        run: bash tests/test.sh

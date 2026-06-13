@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# headshot — thin launcher for headshot.py (so `headshot me.jpg` works on PATH)
+exec python3 "$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/headshot.py" "$@"
