@@ -3,12 +3,12 @@
 [![ci](https://github.com/CastilloworksAi/headshot/actions/workflows/ci.yml/badge.svg)](https://github.com/CastilloworksAi/headshot/actions/workflows/ci.yml)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-**Turn a selfie into studio headshots — on your own GPU, for free.**
+**Turn a selfie into studio headshots, on your own GPU, for free.**
 
 People pay $40+ to apps that do this in the cloud with your face. `headshot`
 does it locally: it generates a professional portrait and swaps *your* real face
 onto it (via [ReActor](https://github.com/Gourieff/ComfyUI-ReActor)), so the
-result actually looks like you — not a stranger who kinda resembles you.
+result actually looks like you, not a stranger who kinda resembles you.
 
 ```bash
 headshot me.jpg                      # corporate look (default)
@@ -65,7 +65,7 @@ Because the base is freshly generated, you get clean studio lighting and
 wardrobe; because ReActor swaps your actual face on top, it stays *you*.
 
 ### Tips for good results
-- Use a **clear, front-facing** selfie with even lighting — that's the face it
+- Use a **clear, front-facing** selfie with even lighting. That's the face it
   copies.
 - `--count 4` gives you variations (it nudges the seed each time); keep the best.
 - Different `--style` values reuse the same face, so you can build a whole set.
@@ -81,9 +81,9 @@ wardrobe; because ReActor swaps your actual face on top, it stays *you*.
 | `--seed` | random | reproduce a result |
 | `--size` | `832x1216` | portrait `WxH` |
 | `--out` | `./headshots` | output folder |
-| `--dry-run` | — | print the graph, generate nothing |
-| `--check` | — | verify ComfyUI + ReActor |
-| `--list-styles` | — | print styles |
+| `--dry-run` | - | print the graph, generate nothing |
+| `--check` | - | verify ComfyUI + ReActor |
+| `--list-styles` | - | print styles |
 
 ## Development
 
@@ -101,9 +101,9 @@ runs `shellcheck`.
 
 ## A note on consent
 
-Only swap faces you have the right to use — your own, or someone who agreed.
+Only swap faces you have the right to use: your own, or someone who agreed.
 Don't make images of real people without their consent.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE).
